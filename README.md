@@ -1,60 +1,112 @@
 # Jonathan Ahn — Data Science Portfolio
 
-**Co-founder, NYX Aether LLC · Active contributor · Built the Players & Teams experience for an MLB analytics platform**
+**Co-founder, NYX Aether LLC · Active contributor · Built the NBA and MLB Players & Teams experience for a sports analytics platform**
 
-[My work](#my-work--players--teams) · [Forecasting engine](#the-platforms-forecasting-engine) · [Skills](#skills) · [Live product](https://baseball.nyx-aether.com)
+[NBA work](#my-work--nba-players--teams) · [MLB work](#also-built--mlb-players--teams) · [Forecasting engine](#the-platforms-forecasting-engine) · [Skills](#skills) · [Live product](https://baseball.nyx-aether.com/?sport=nba)
 
-I'm a co-founder of NYX Aether LLC and an active contributor to its MLB analytics platform, where I built the Players and Teams pages, including every individual player and team page. I care about analytics that hold up outside the notebook: numbers with honest context, presented so fans can actually read them.
+I'm a co-founder of NYX Aether LLC and an active contributor to its sports analytics platform, where I built the Players and Teams pages for the NBA and MLB, including every individual player and team page. I care about analytics that hold up outside the notebook: numbers with honest context, presented so fans can actually read them.
 
 ---
 
-## NYX Aether — Baseball Intelligence
+## NYX Aether — Baseball & Basketball Intelligence
 
-> **My role:** Co-founder of **NYX Aether LLC** and an active contributor to the platform. I developed the **Players** and **Teams** sections, including the individual player and team pages.
+> **My role:** Co-founder of **NYX Aether LLC** and an active contributor to the platform. I developed the **Players** and **Teams** sections for the **NBA** and **MLB**, including the individual player and team pages.
 
-[NYX Aether](https://baseball.nyx-aether.com) is a free MLB analytics and forecasting platform that turns public baseball data into plain-language insight: live scores, matchup context, standings, player and team intelligence, and calibrated pregame win probabilities.
+[NYX Aether](https://baseball.nyx-aether.com) is a free sports analytics platform that turns public data into plain-language insight: live scores, matchup context, standings, player and team intelligence, and pregame win probabilities from betting markets. Its NBA Players and Teams pages cover league leaders, a directory of current players, conference standings, and a page for every player and every current club, with the stats computed from stored box scores, results, and shot data.
 
-## My work — Players & Teams
+## My work — NBA Players & Teams
 
-### Players page
+The NBA pages share the design of the MLB pages and are built around basketball's own numbers: per-game averages, shooting efficiency, plus-minus, pace, and offensive and defensive ratings.
 
-![Players page — MLB hitting leaders](assets/screenshots/players.png)
+### NBA Players page
 
-- MLB top-five leader boards for hitters (AVG, HR, RBI, H, SB, OPS) and pitchers (W, ERA, SV, K, WHIP, FIP), showing tied ranks and MLB's qualified-player minimums for rate stats.
-- A season selector and a link to the full season stats table.
-- Hot and cold form badges beside hitters. They compare the team's last 10 games with the hitter's own season to date. Mastery-class badges highlight each player's standout skills.
-- A "How to read the leaders" glossary that explains every stat in plain language.
+[Live page →](https://baseball.nyx-aether.com/players?sport=nba)
 
-### Individual player page
+![NBA Players page — season leaders and big games](assets/screenshots/nba-players.png)
 
-![Individual player page — Yordan Alvarez](assets/screenshots/player.png)
+- **Season leaders:** nine top-five boards (points, rebounds, assists, steals, blocks, field-goal %, threes made, three-point %, and free-throw %). Only qualified players rank: at least 70% of their club's games for the per-game boards, and the NBA's prorated minimums for the shooting boards.
+- **Big games:** switchable top-five lists of the players with the most triple-doubles or double-doubles, and the most 30-, 40-, or 50-point games, with ties marked.
+- **League leaders ticker:** a slowly scrolling row with the leader in all nine categories. It pauses under the mouse, and every name opens that player's page.
+- **Hot, cold, and injured marks:** a flame or snowflake after a name compares a player's last five games with his earlier games this season across six stats, stacked up to three times by level. A white cross on red flags players on the latest injury report as out, doubtful, questionable, or day-to-day. Hover a mark for the details.
+- **How to read:** a plain-language guide to per-game values, qualification, ties, the marks beside names, and where the numbers come from.
 
-- **Profile header:** headline stats, a radar chart against an elite full season, and a hitter/pitcher toggle.
-- **Percentile context:** batting and fielding percentile bars against hitters in the NYX database with 100+ PA, Statcast quality-of-contact percentiles, and MLB league-rank badges.
-- **Recent form:** a rolling 10-game trend line across the last 30 games, switchable by stat, with a last 7 / 15 / 30 game table.
-- **Storylines:** awards, standout box scores, and season notes. A "What stands out" list ranks feats by how rare they were among qualified hitters, next to an NYX Impact score.
-- **Statcast views:** batted-ball spray profile, launch angle, strike-zone profile, and exit velocity distribution.
-- **Plate discipline and splits:** K%, BB%, swing, whiff, and contact rates, and splits vs RHP / LHP and home / away, plus an in-season last-14-days split.
+### NBA player directory
 
-### Teams page
+[Live page →](https://baseball.nyx-aether.com/players?sport=nba&players=current)
 
-![Teams page — season overview and division standings](assets/screenshots/teams.png)
+![NBA player directory — current players sorted by points per game](assets/screenshots/nba-player-directory.png)
 
-- Recent team performance, including a postseason series recap with game-by-game results and the regular-season head-to-head.
-- Season standouts: best record, most runs scored, fewest runs allowed, and longest win streak.
-- Division standings for all six divisions, with streaks, postseason outcome, and a last-10 sparkline for every club.
+- **Two lists:** Current Season shows every player on the latest daily list of current NBA players, with games played and this season's per-game averages. All History switches to every stored player, former franchises included, with career averages.
+- **Sort by stat:** the list opens on points per game. Click any stat header from MIN to +/- to sort by it, and click again to flip the order. Every column header explains itself on hover.
+- **Filter and search:** by position (G, F, or C, combination positions included), by team from a menu grouped by conference, or by the start of a first or last name.
+- **At a glance:** the Current Season list carries the same hot, cold, and injured marks as the NBA Players page. The directory shows 50 players a page, links to every player's page and every current club's page, and turns into compact cards with a Sort menu on a phone.
 
-### Individual team page
+### Individual NBA player page
 
-![Individual team page — Houston Astros](assets/screenshots/team.png)
+[Live page →](https://baseball.nyx-aether.com/players?sport=nba&player=56677822)
 
-- **Team header:** record, run differential, division finish, and a radar chart of key team stats.
-- **League ranks:** batting, fielding, pitching, and bullpen stats ranked among all 30 clubs.
-- **Last 10 games:** results, run differential, and the running record after each game.
-- **Context cards:** top hitter and pitcher, team storylines, next game or season status, postseason result, and best MLB rank.
-- **Standings, splits, and injuries:** division standings, batting splits (home / away, vs LHP / RHP, last 30 days), and the current injured list.
+![Individual NBA player page — Victor Wembanyama](assets/screenshots/nba-player.png)
 
-_Screenshots captured from the live product on November 8, 2026, after the 2026 season ended._
+- **Profile header:** position, height, weight, college or pre-NBA club, country, and draft slot; the season's per-game line; and a radar chart of six stats against an elite full season.
+- **Highlights:** a standout card (here, his #1 NBA rank in blocks per game), plus his double-doubles and triple-doubles this season, with a mark for each of his last 10 games.
+- **Last 10 games and next opponent:** last-10 averages, the team's record in those games, and his plus-minus; then the team's next game, with his numbers against that opponent this season and last, the opponent's defensive ranks, and both clubs' injury counts. Both clubs' injury lists and the game's analysis page are one click away.
+- **Recent form:** a game-by-game bar chart against his average for points, rebounds, assists, PRA (the three added together), threes made, steals, or blocks, over his last 5, 10, or 20 games (all, home, or away), with this season's game log in a pop-up (below).
+- **Storylines:** "In the news" items on streaks, hot stretches, and big box scores, and a "What stands out" note.
+- **Splits, minutes, and usage:** home / away, wins / losses, starter / bench, and back-to-back (0 days rest) splits with true shooting, plus his minutes and usage rate over the last 10 games against his season average.
+- **Shooting:** a half-court shot chart with his FG% and attempts in eight areas, each graded Poor, Average, or Good once it has 5 attempts; a scoring profile (true shooting against the NBA average; points from twos, threes, and free throws); and makes and attempts by zone.
+- **Career and injuries:** a career card whose "All career stats" pop-up lists every season, and an injury card with his status on the latest injury report and a pop-up of major injuries on the reports stored since October 27, 2026.
+
+<p align="center"><img src="assets/screenshots/nba-player-game-log.png" width="780" alt="See full stats pop-up — Victor Wembanyama's last 10 games"></p>
+<p align="center"><em>Pop-up: "See full stats" opens his game log for the last 5, 10, or 20 games, or the whole season.</em></p>
+
+### NBA Teams page
+
+[Live page →](https://baseball.nyx-aether.com/nba/teams)
+
+![NBA Teams page — conference standings](assets/screenshots/nba-teams.png)
+
+- **Conference standings:** all 30 clubs in side-by-side Western and Eastern Conference tables with record, win %, streak, a last-10 W/L strip, point differential per game, and the next opponent. Every club name opens its team page.
+- **Conference highlights:** each conference's Leader, its Hottest club (the longest active winning streak), and its Best Diff. (the highest point differential per game).
+- **Hot and cold form:** a flame (wins) or snowflake (losses) after a club's name shows its form over the last 10 games: once for 6 or 7, twice for 8 or 9, and three times for all 10.
+- **Team leaders ticker:** the league leader in nine team stats, from points scored and fewest points allowed to three-point %.
+- **Filter, search, and sort:** show the West or East alone, switch to a Divisions view of all six divisions, search for a team, or sort by record, point differential, streak, or name.
+
+### Individual NBA team page
+
+[Live page →](https://baseball.nyx-aether.com/nba/teams/sas)
+
+![Individual NBA team page — San Antonio Spurs](assets/screenshots/nba-team.png)
+
+- **Team header:** record, games behind, point differential, conference and division place, and last season's record; points scored and allowed per game, net rating, and pace; and a six-sided chart that places the club's offensive and defensive ratings, shooting, turnovers, offensive rebounding, and free-throw rate within this season's league range.
+- **Team strength and last 10 games:** the club's standout NBA rank; the last-10 record, point margin, and streak; and the next game, with the record against that opponent this season and last, the last meeting, the opponent's defensive ranks, and both clubs' injury counts.
+- **Recent form:** a bar per game for point margin, points scored, or points allowed. Switch between the whole game, either half, or any quarter; all, home, or away games; and the last 5, 10, or 20 games or the whole season. Clicking a bar opens the club's box score for that game (below).
+- **Top players and rookies:** the club's five leading scorers with a last-5 trend against their season average, and a Rookie Watch of its newest draft class.
+- **Splits that matter:** record and point margin at home and away, against each conference, on back-to-backs and with rest, and against teams at .500 or better and below .500.
+- **Ranked team stats:** team efficiency with a Four Factors switch, an offense profile, and a defense & rebounding card, each stat ranked among the 30 clubs.
+- **Context:** team storylines, the latest availability report, the full conference standings, and next-game context with rest days, the season series, and the games after it.
+
+<p align="center"><img src="assets/screenshots/nba-team-box-score.png" width="780" alt="Box score pop-up — Spurs vs Celtics, November 29"></p>
+<p align="center"><em>Pop-up: each bar in the Recent form chart opens the club's box score for that game.</em></p>
+
+_Screenshots captured from the live product on December 3, 2026, during the 2026–27 NBA regular season._
+
+## Also built — MLB Players & Teams
+
+The MLB Players and Teams pages came first. _Captured December 3, 2026, after the 2026 MLB season ended._
+
+<p>
+  <img src="assets/screenshots/mlb-players.png" width="49%" alt="MLB Players page — hitting leaders">
+  <img src="assets/screenshots/mlb-player.png" width="49%" alt="Individual MLB player page — Yordan Alvarez">
+</p>
+<p>
+  <img src="assets/screenshots/mlb-teams.png" width="49%" alt="MLB Teams page — final 2026 division standings">
+  <img src="assets/screenshots/mlb-team.png" width="49%" alt="Individual MLB team page — Houston Astros">
+</p>
+
+- **Players:** MLB's top five in six hitting and six pitching categories, with tied ranks, qualified-player minimums for rate stats, hot and cold form marks for hitters, skill badges (mastery classes such as Slugger), a plain-language How to read guide, and a link to the season stats table.
+- **Player page (Yordan Alvarez):** headline stats with a radar chart against an elite full season; batting and fielding percentile bars against hitters in the NYX database; a rolling 10-game form chart; storylines with his 2026 awards; Statcast batted-ball, launch-angle, zone, and exit-velocity charts; plate discipline and splits; and a career stats card (2026 so far).
+- **Teams:** all six division tables with a last-10 W/L strip, run differential per game, games behind, and postseason results, plus the World Series recap and season standouts.
+- **Team page (Houston Astros):** record, run differential, and division finish; batting, fielding, pitching, and bullpen stats ranked among all 30 clubs; and the last 10 games, top players, storylines, standings, splits, and the injured list.
 
 ---
 
@@ -135,7 +187,7 @@ The first run of this comparison wasn't reproducible. The cause was paginated da
 
 ## Skills
 
-**Sports analytics product (my work):** Player & Team Pages · Leaderboards · Percentile & League-Rank Context · Splits · Rolling Form Trends · Statcast Visualizations
+**Sports analytics product (my work):** NBA & MLB Player and Team Pages · League Leaderboards · Sortable Player Directory · Conference Standings · Shot Charts · Rolling Form Trends · Hot/Cold Form Ratings · Splits & Percentile Context · Injury Reports · Statcast Visualizations
 
 **Platform tech stack:** Python · SQL · PostgreSQL / Supabase · pandas · scikit-learn · TypeScript · Next.js · GitHub Actions · Cloudflare Workers · Vercel
 
@@ -149,4 +201,4 @@ GitHub: [@ahnjon](https://github.com/ahnjon)
 
 ---
 
-_NYX Aether uses free public data sources (MLB Stats API, Statcast, The Odds API, Kalshi, Open-Meteo, NOAA). It is independent and not affiliated with, sponsored by, or endorsed by Major League Baseball or any data provider. Data shown in the screenshots remains the property of its respective owners._
+_NYX Aether's data sources include the MLB Stats API and Statcast for baseball, BALLDONTLIE for basketball, The Odds API for market prices, and Open-Meteo and NOAA for weather. It is independent and not affiliated with, sponsored by, or endorsed by Major League Baseball, the National Basketball Association, the National Football League, or any data provider. Data, team names, and trademarks shown in the screenshots belong to their respective owners._
